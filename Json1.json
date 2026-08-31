@@ -1,0 +1,288 @@
+{
+  "idRecord": "test_gyn_obs_neonatal_005",
+  "idText": "test_text_gyn_obs_neonatal_005",
+  "textClinicalJudgement": {
+    "diag": [
+      {
+        "entity": "dinámica uterina franca",
+        "start": 91,
+        "end": 114,
+        "otros": "útero",
+        "caused_by": null,
+        "metadata": {
+          "site": null,
+          "etiology": "desconocido",
+          "certainty": "confirmado",
+          "temporal_state": "activo",
+          "course": "agudo",
+          "laterality": "ninguno",
+          "external_cause": "si",
+          "pregnancy": "parto",
+          "neonatal": "no",
+          "severity_complications": "no_especificado",
+          "complication_present": "no",
+          "initials": "no",
+          "post_surgical": null
+        }
+      },
+      {
+        "entity": "cefalea intensa",
+        "start": 116,
+        "end": 131,
+        "otros": "",
+        "caused_by": null,
+        "metadata": {
+          "site": null,
+          "etiology": "desconocido",
+          "certainty": "confirmado",
+          "temporal_state": "activo",
+          "course": "agudo",
+          "laterality": "ninguno",
+          "external_cause": "si",
+          "pregnancy": "parto",
+          "neonatal": "no",
+          "severity_complications": "no_especificado",
+          "complication_present": "no",
+          "initials": "no",
+          "post_surgical": null
+        }
+      },
+      {
+        "entity": "preeclampsia grave",
+        "start": 215,
+        "end": 233,
+        "otros": "",
+        "caused_by": null,
+        "metadata": {
+          "site": null,
+          "etiology": "desconocido",
+          "certainty": "confirmado",
+          "temporal_state": "activo",
+          "course": "agudo",
+          "laterality": "ninguno",
+          "external_cause": "si",
+          "pregnancy": "parto",
+          "neonatal": "no",
+          "severity_complications": "grave",
+          "complication_present": "si",
+          "initials": "no",
+          "post_surgical": null
+        }
+      },
+      {
+        "entity": "sufrimiento fetal agudo",
+        "start": 293,
+        "end": 316,
+        "otros": "feto",
+        "caused_by": null,
+        "metadata": {
+          "site": null,
+          "etiology": "desconocido",
+          "certainty": "confirmado",
+          "temporal_state": "activo",
+          "course": "agudo",
+          "laterality": "ninguno",
+          "external_cause": "si",
+          "pregnancy": "parto",
+          "neonatal": "no",
+          "severity_complications": "no_especificado",
+          "complication_present": "no",
+          "initials": "no",
+          "post_surgical": null
+        }
+      },
+      {
+        "entity": "distrés respiratorio neonatal",
+        "start": 526,
+        "end": 555,
+        "otros": "pulmones",
+        "caused_by": null,
+        "metadata": {
+          "site": "pulmón",
+          "etiology": "desconocido",
+          "certainty": "confirmado",
+          "temporal_state": "activo",
+          "course": "agudo",
+          "laterality": "ninguno",
+          "external_cause": "no",
+          "pregnancy": "no_aplica",
+          "neonatal": "si",
+          "severity_complications": "leve",
+          "complication_present": "si",
+          "initials": "no",
+          "post_surgical": null
+        }
+      },
+      {
+        "entity": "taquipnea transitoria",
+        "start": 574,
+        "end": 595,
+        "otros": "pulmones",
+        "caused_by": null,
+        "metadata": {
+          "site": "pulmón",
+          "etiology": "desconocido",
+          "certainty": "confirmado",
+          "temporal_state": "activo",
+          "course": "agudo",
+          "laterality": "ninguno",
+          "external_cause": "no",
+          "pregnancy": "no_aplica",
+          "neonatal": "si",
+          "severity_complications": "leve",
+          "complication_present": "si",
+          "initials": "no",
+          "post_surgical": null
+        }
+      },
+      {
+        "entity": "quejido espiratorio",
+        "start": 598,
+        "end": 617,
+        "otros": "pulmones",
+        "caused_by": null,
+        "metadata": {
+          "site": "pulmón",
+          "etiology": "desconocido",
+          "certainty": "confirmado",
+          "temporal_state": "activo",
+          "course": "agudo",
+          "laterality": "ninguno",
+          "external_cause": "no",
+          "pregnancy": "no_aplica",
+          "neonatal": "si",
+          "severity_complications": "leve",
+          "complication_present": "si",
+          "initials": "no",
+          "post_surgical": null
+        }
+      }
+    ],
+    "proc": [
+      {
+        "entity": "cesárea segmentaria urgente",
+        "start": 341,
+        "end": 368,
+        "otros": "útero",
+        "caused_by": null,
+        "metadata": {
+          "site": "útero",
+          "etiology": "desconocido",
+          "certainty": "confirmado",
+          "temporal_state": "activo",
+          "course": "desconocido",
+          "laterality": "ninguno",
+          "external_cause": "no",
+          "pregnancy": "parto",
+          "neonatal": "no",
+          "severity_complications": "no_especificado",
+          "complication_present": "no",
+          "initials": "no",
+          "post_surgical": null
+        }
+      },
+      {
+        "entity": "CPAP nasal",
+        "start": 722,
+        "end": 732,
+        "otros": "pulmones",
+        "caused_by": null,
+        "metadata": {
+          "site": "sistema respiratorio",
+          "etiology": "desconocido",
+          "certainty": "confirmado",
+          "temporal_state": "activo",
+          "course": "desconocido",
+          "laterality": "ninguno",
+          "external_cause": "no",
+          "pregnancy": "no_aplica",
+          "neonatal": "si",
+          "severity_complications": "no_especificado",
+          "complication_present": "no",
+          "initials": "si",
+          "post_surgical": null
+        }
+      }
+    ],
+    "morph": []
+  },
+  "textEvolution": {
+    "diag": [],
+    "proc": [],
+    "morph": []
+  },
+  "textBackground": {
+    "diag": [
+      {
+        "entity": "traumatismo pélvico",
+        "start": 89,
+        "end": 108,
+        "otros": "pélvis",
+        "caused_by": null,
+        "metadata": {
+          "site": "pélvis",
+          "etiology": "traumatico",
+          "certainty": "confirmado",
+          "temporal_state": "antecedente",
+          "course": "agudo",
+          "laterality": "ninguno",
+          "external_cause": "si",
+          "pregnancy": "no_aplica",
+          "neonatal": "no",
+          "severity_complications": "no_especificado",
+          "complication_present": "no",
+          "initials": "no",
+          "post_surgical": null
+        }
+      }
+    ],
+    "proc": [
+      {
+        "entity": "osteosíntesis",
+        "start": 189,
+        "end": 202,
+        "otros": "pélvis",
+        "caused_by": null,
+        "metadata": {
+          "site": "pélvis",
+          "etiology": "desconocido",
+          "certainty": "confirmado",
+          "temporal_state": "antecedente",
+          "course": "desconocido",
+          "laterality": "ninguno",
+          "external_cause": "no",
+          "pregnancy": "no_aplica",
+          "neonatal": "no",
+          "severity_complications": "no_especificado",
+          "complication_present": "no",
+          "initials": "no",
+          "post_surgical": null
+        }
+      }
+    ],
+    "morph": []
+  },
+  "textAnamnesis": {
+    "diag": [],
+    "proc": [],
+    "morph": []
+  },
+  "textProcedures": {
+    "diag": [],
+    "proc": [],
+    "morph": []
+  },
+  "textOthers": null,
+  "idCoder": 789,
+  "age": 32,
+  "biologicalSex": false,
+  "service": 415,
+  "modelVersion": "v1.0",
+  "_raw_texts": {
+    "textClinicalJudgement": "Gestante de 38 semanas que ingresa de urgencia en el servicio de Obstetricia por presentar dinámica uterina franca, cefalea intensa y cifras tensionales de 170/110 mmHg. Tras la evaluación, se confirma un cuadro de preeclampsia grave en curso de parto. Ante el riesgo inminente de eclampsia y sufrimiento fetal agudo, se decide realizar una cesárea segmentaria urgente. \n\nSe obtiene un recién nacido vivo pretérmino tardío de 38 semanas, con un peso de 2.450 gramos. A los 10 minutos de vida, el neonato presenta un cuadro de distrés respiratorio neonatal caracterizado por taquipnea transitoria y quejido espiratorio. Se decide su traslado inmediato al servicio de Neonatología para monitorización continua y soporte con CPAP nasal. \n\nLa madre evoluciona favorablemente en el postparto inmediato, lográndose el control de las cifras tensionales con labetalol intravenoso.",
+    "textEvolution": "",
+    "textBackground": "La paciente es una mujer de 32 años, primigesta. Como antecedente de interés, refiere un traumatismo pélvico por caída accidental de altura a los 15 años, resuelto quirúrgicamente mediante osteosíntesis y sin secuelas mecánicas actuales en el canal del parto.",
+    "textAnamnesis": "",
+    "textProcedures": ""
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "idRecord": "test_siglas_med_010",
+  "idText": "test_text_siglas_med_010",
+  "textClinicalJudgement": {
+    "diag": [
+      {
+        "entity": "ACV isquémico agudo",
+        "start": 97,
+        "end": 116,
+        "otros": "",
+        "caused_by": null,
+        "metadata": {
+          "site": "cerebro",
+          "etiology": "desconocido",
+          "certainty": "confirmado",
+          "temporal_state": "activo",
+          "course": "agudo",
+          "laterality": "ninguno",
+          "external_cause": "no",
+          "pregnancy": "no_aplica",
+          "neonatal": "no",
+          "severity_complications": "no_especificado",
+          "complication_present": "no",
+          "initials": "no",
+          "post_surgical": null
+        }
+      },
+      {
+        "entity": "disartria",
+        "start": 158,
+        "end": 167,
+        "otros": "",
+        "caused_by": null,
+        "metadata": {
+          "site": "laringe",
+          "etiology": "desconocido",
+          "certainty": "confirmado",
+          "temporal_state": "activo",
+          "course": "agudo",
+          "laterality": "ninguno",
+          "external_cause": "no",
+          "pregnancy": "no_aplica",
+          "neonatal": "no",
+          "severity_complications": "no_especificado",
+          "complication_present": "no",
+          "initials": "no",
+          "post_surgical": null
+        }
+      },
+      {
+        "entity": "hemiparesia derecha",
+        "start": 170,
+        "end": 189,
+        "otros": "",
+        "caused_by": null,
+        "metadata": {
+          "site": "cerebro",
+          "etiology": "desconocido",
+          "certainty": "confirmado",
+          "temporal_state": "activo",
+          "course": "agudo",
+          "laterality": "derecho",
+          "external_cause": "no",
+          "pregnancy": "no_aplica",
+          "neonatal": "no",
+          "severity_complications": "no_especificado",
+          "complication_present": "no",
+          "initials": "no",
+          "post_surgical": null
+        }
+      },
+      {
+        "entity": "ICTUS isquémico",
+        "start": 384,
+        "end": 399,
+        "otros": "territorio de la ACM izquierda",
+        "caused_by": null,
+        "metadata": {
+          "site": "cerebro",
+          "etiology": "desconocido",
+          "certainty": "confirmado",
+          "temporal_state": "activo",
+          "course": "agudo",
+          "laterality": "izquierdo",
+          "external_cause": "no",
+          "pregnancy": "no_aplica",
+          "neonatal": "no",
+          "severity_complications": "no_especificado",
+          "complication_present": "no",
+          "initials": "no",
+          "post_surgical": null
+        }
+      },
+      {
+        "entity": "sangrado agudo",
+        "start": 336,
+        "end": 350,
+        "otros": "",
+        "caused_by": null,
+        "metadata": {
+          "site": "cerebro",
+          "etiology": "desconocido",
+          "certainty": "descartado",
+          "temporal_state": "desconocido",
+          "course": "desconocido",
+          "laterality": "ninguno",
+          "external_cause": "no",
+          "pregnancy": "no_aplica",
+          "neonatal": "no",
+          "severity_complications": "no_especificado",
+          "complication_present": "no",
+          "initials": "no",
+          "post_surgical": null
+        }
+      }
+    ],
+    "proc": [
+      {
+        "entity": "TC craneal",
+        "start": 304,
+        "end": 314,
+        "otros": "",
+        "caused_by": null,
+        "metadata": {
+          "site": "cráneo",
+          "etiology": "desconocido",
+          "certainty": "confirmado",
+          "temporal_state": "activo",
+          "course": "desconocido",
+          "laterality": "ninguno",
+          "external_cause": "no",
+          "pregnancy": "no_aplica",
+          "neonatal": "no",
+          "severity_complications": "no_especificado",
+          "complication_present": "no",
+          "initials": "si",
+          "post_surgical": null
+        }
+      },
+      {
+        "entity": "rTPA intravenoso",
+        "start": 534,
+        "end": 550,
+        "otros": "",
+        "caused_by": null,
+        "metadata": {
+          "site": "cerebro",
+          "etiology": "desconocido",
+          "certainty": "confirmado",
+          "temporal_state": "activo",
+          "course": "desconocido",
+          "laterality": "ninguno",
+          "external_cause": "no",
+          "pregnancy": "no_aplica",
+          "neonatal": "no",
+          "severity_complications": "no_especificado",
+          "complication_present": "no",
+          "initials": "si",
+          "post_surgical": null
+        }
+      }
+    ],
+    "morph": []
+  },
+  "textBackground": {
+    "diag": [
+      {
+        "entity": "HTA",
+        "start": 43,
+        "end": 46,
+        "otros": "",
+        "caused_by": null,
+        "metadata": {
+          "site": "corazón",
+          "etiology": "desconocido",
+          "certainty": "confirmado",
+          "temporal_state": "antecedente",
+          "course": "desconocido",
+          "laterality": "ninguno",
+          "external_cause": "no",
+          "pregnancy": "no_aplica",
+          "neonatal": "no",
+          "severity_complications": "no_especificado",
+          "complication_present": "no",
+          "initials": "si",
+          "post_surgical": null
+        }
+      },
+      {
+        "entity": "DM2",
+        "start": 95,
+        "end": 98,
+        "otros": "",
+        "caused_by": null,
+        "metadata": {
+          "site": "pancreas",
+          "etiology": "desconocido",
+          "certainty": "confirmado",
+          "temporal_state": "antecedente",
+          "course": "desconocido",
+          "laterality": "ninguno",
+          "external_cause": "no",
+          "pregnancy": "no_aplica",
+          "neonatal": "no",
+          "severity_complications": "no_especificado",
+          "complication_present": "no",
+          "initials": "si",
+          "post_surgical": null
+        }
+      },
+      {
+        "entity": "DLP mixta",
+        "start": 129,
+        "end": 138,
+        "otros": "",
+        "caused_by": null,
+        "metadata": {
+          "site": "corazón",
+          "etiology": "desconocido",
+          "certainty": "confirmado",
+          "temporal_state": "antecedente",
+          "course": "desconocido",
+          "laterality": "ninguno",
+          "external_cause": "no",
+          "pregnancy": "no_aplica",
+          "neonatal": "no",
+          "severity_complications": "no_especificado",
+          "complication_present": "no",
+          "initials": "si",
+          "post_surgical": null
+        }
+      },
+      {
+        "entity": "Fumadora activa",
+        "start": 173,
+        "end": 188,
+        "otros": "",
+        "caused_by": null,
+        "metadata": {
+          "site": null,
+          "etiology": "toxico",
+          "certainty": "confirmado",
+          "temporal_state": "antecedente",
+          "course": "desconocido",
+          "laterality": "ninguno",
+          "external_cause": "no",
+          "pregnancy": "no_aplica",
+          "neonatal": "no",
+          "severity_complications": "no_especificado",
+          "complication_present": "no",
+          "initials": "no",
+          "post_surgical": null
+        }
+      }
+    ],
+    "proc": [],
+    "morph": []
+  },
+  "textEvolution": {
+    "diag": [],
+    "proc": [],
+    "morph": []
+  },
+  "textAnamnesis": {
+    "diag": [],
+    "proc": [],
+    "morph": []
+  },
+  "textProcedures": {
+    "diag": [],
+    "proc": [],
+    "morph": []
+  },
+  "textOthers": {
+    "diag": [],
+    "proc": [],
+    "morph": []
+  },
+  "idCoder": 612,
+  "age": 54,
+  "biologicalSex": false,
+  "service": 108,
+  "modelVersion": "v1.0",
+  "_raw_texts": {
+    "textClinicalJudgement": "Paciente mujer de 54 años que acude al servicio de Urgencias por presentar cuadro compatible con ACV isquémico agudo de 3 horas de evolución, manifestado por disartria y hemiparesia derecha brusca mientras caminaba. \n\nA la exploración física inicial se calcula una escala NIHSS de 14 puntos. Se solicita TC craneal urgente que descarta sangrado agudo, confirmándose el diagnóstico de ICTUS isquémico en el territorio de la ACM izquierda. Tras verificar la ausencia de contraindicaciones, se inicia tratamiento de reperfusión mediante rTPA intravenoso dentro de la ventana terapéutica.",
+    "textBackground": "Entre sus antecedentes personales destacan HTA de 10 años de evolución en tratamiento con AGL, DM2 mal controlada (HbA1c 8.2%) y DLP mixta. Niega antecedente de AIT previo. Fumadora activa de 10 cigarrillos/día.",
+    "textEvolution": "",
+    "textAnamnesis": "",
+    "textProcedures": "",
+    "textOthers": ""
+  }
+}

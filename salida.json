@@ -1,0 +1,478 @@
+{
+  "idRecord": "test_siglas_med_010",
+  "idText": "test_text_siglas_med_010",
+  "textClinicalJudgement": {
+    "diag": [
+      {
+        "entity": "ACV isquémico agudo",
+        "start": 97,
+        "end": 116,
+        "otros": "",
+        "caused_by": null,
+        "metadata": {
+          "site": "cerebro",
+          "etiology": "desconocido",
+          "certainty": "confirmado",
+          "temporal_state": "activo",
+          "course": "agudo",
+          "laterality": "ninguno",
+          "external_cause": "no",
+          "pregnancy": "no_aplica",
+          "neonatal": "no",
+          "severity_complications": "no_especificado",
+          "complication_present": "no",
+          "initials": "no",
+          "post_surgical": null
+        }
+      },
+      {
+        "entity": "disartria",
+        "start": 158,
+        "end": 167,
+        "otros": "",
+        "caused_by": null,
+        "metadata": {
+          "site": "laringe",
+          "etiology": "desconocido",
+          "certainty": "confirmado",
+          "temporal_state": "activo",
+          "course": "agudo",
+          "laterality": "ninguno",
+          "external_cause": "no",
+          "pregnancy": "no_aplica",
+          "neonatal": "no",
+          "severity_complications": "no_especificado",
+          "complication_present": "no",
+          "initials": "no",
+          "post_surgical": null
+        }
+      },
+      {
+        "entity": "hemiparesia derecha",
+        "start": 170,
+        "end": 189,
+        "otros": "",
+        "caused_by": null,
+        "metadata": {
+          "site": "cerebro",
+          "etiology": "desconocido",
+          "certainty": "confirmado",
+          "temporal_state": "activo",
+          "course": "agudo",
+          "laterality": "derecho",
+          "external_cause": "no",
+          "pregnancy": "no_aplica",
+          "neonatal": "no",
+          "severity_complications": "no_especificado",
+          "complication_present": "no",
+          "initials": "no",
+          "post_surgical": null
+        }
+      },
+      {
+        "entity": "ICTUS isquémico",
+        "start": 384,
+        "end": 399,
+        "otros": "territorio de la ACM izquierda",
+        "caused_by": null,
+        "metadata": {
+          "site": "cerebro",
+          "etiology": "desconocido",
+          "certainty": "confirmado",
+          "temporal_state": "activo",
+          "course": "agudo",
+          "laterality": "izquierdo",
+          "external_cause": "no",
+          "pregnancy": "no_aplica",
+          "neonatal": "no",
+          "severity_complications": "no_especificado",
+          "complication_present": "no",
+          "initials": "no",
+          "post_surgical": null
+        }
+      },
+      {
+        "entity": "sangrado agudo",
+        "start": 336,
+        "end": 350,
+        "otros": "",
+        "caused_by": null,
+        "metadata": {
+          "site": "cerebro",
+          "etiology": "desconocido",
+          "certainty": "descartado",
+          "temporal_state": "desconocido",
+          "course": "desconocido",
+          "laterality": "ninguno",
+          "external_cause": "no",
+          "pregnancy": "no_aplica",
+          "neonatal": "no",
+          "severity_complications": "no_especificado",
+          "complication_present": "no",
+          "initials": "no",
+          "post_surgical": null
+        }
+      }
+    ],
+    "proc": [
+      {
+        "entity": "TC craneal",
+        "start": 304,
+        "end": 314,
+        "otros": "",
+        "caused_by": null,
+        "metadata": {
+          "site": "cráneo",
+          "etiology": "desconocido",
+          "certainty": "confirmado",
+          "temporal_state": "activo",
+          "course": "desconocido",
+          "laterality": "ninguno",
+          "external_cause": "no",
+          "pregnancy": "no_aplica",
+          "neonatal": "no",
+          "severity_complications": "no_especificado",
+          "complication_present": "no",
+          "initials": "si",
+          "post_surgical": null
+        },
+        "posible_matches": [
+          {
+            "Sigla": "TC",
+            "Descripción": "Tejido conectivo.",
+            "Servicio 1": "Ninguno",
+            "Servicio 2": null,
+            "Servicio 3": null,
+            "Notas": null
+          },
+          {
+            "Sigla": "TC",
+            "Descripción": "Tejido conjuntivo.",
+            "Servicio 1": "Ninguno",
+            "Servicio 2": null,
+            "Servicio 3": null,
+            "Notas": null
+          },
+          {
+            "Sigla": "TC",
+            "Descripción": "Tomografía computarizada.",
+            "Servicio 1": "Radiología",
+            "Servicio 2": null,
+            "Servicio 3": null,
+            "Notas": null
+          },
+          {
+            "Sigla": "TC",
+            "Descripción": "Trasplante cardiaco.",
+            "Servicio 1": "Cardiología y Cirugía vascular",
+            "Servicio 2": null,
+            "Servicio 3": null,
+            "Notas": null
+          }
+        ]
+      },
+      {
+        "entity": "rTPA intravenoso",
+        "start": 534,
+        "end": 550,
+        "otros": "",
+        "caused_by": null,
+        "metadata": {
+          "site": "cerebro",
+          "etiology": "desconocido",
+          "certainty": "confirmado",
+          "temporal_state": "activo",
+          "course": "desconocido",
+          "laterality": "ninguno",
+          "external_cause": "no",
+          "pregnancy": "no_aplica",
+          "neonatal": "no",
+          "severity_complications": "no_especificado",
+          "complication_present": "no",
+          "initials": "si",
+          "post_surgical": null
+        },
+        "posible_matches": [
+          {
+            "Sigla": "RT",
+            "Descripción": "Radioterapia.",
+            "Servicio 1": "Oncología radioterápica",
+            "Servicio 2": null,
+            "Servicio 3": null,
+            "Notas": null
+          },
+          {
+            "Sigla": "PA",
+            "Descripción": "Pancreatitis aguda.",
+            "Servicio 1": "Aparato digestivo",
+            "Servicio 2": null,
+            "Servicio 3": null,
+            "Notas": null
+          },
+          {
+            "Sigla": "PA",
+            "Descripción": "Presión arterial.",
+            "Servicio 1": "Todos",
+            "Servicio 2": null,
+            "Servicio 3": null,
+            "Notas": null
+          },
+          {
+            "Sigla": "PA",
+            "Descripción": "Pseudomona Aeruginosa.",
+            "Servicio 1": "Enfermedades infecciosas y microbiología",
+            "Servicio 2": null,
+            "Servicio 3": null,
+            "Notas": null
+          },
+          {
+            "Sigla": "TP",
+            "Descripción": "Túbulo proximal.",
+            "Servicio 1": "Urología y Nefrología",
+            "Servicio 2": null,
+            "Servicio 3": null,
+            "Notas": null
+          },
+          {
+            "Sigla": "TP",
+            "Descripción": "Tiempo de protrombina.",
+            "Servicio 1": "Cardiología y Cirugía vascular",
+            "Servicio 2": "Hematología",
+            "Servicio 3": "Angiología",
+            "Notas": null
+          },
+          {
+            "Sigla": "TP",
+            "Descripción": "Trastorno de personalidad.",
+            "Servicio 1": "Salud Mental",
+            "Servicio 2": null,
+            "Servicio 3": null,
+            "Notas": null
+          },
+          {
+            "Sigla": "TP",
+            "Descripción": "Trombopenia.",
+            "Servicio 1": "Urología y Nefrología",
+            "Servicio 2": null,
+            "Servicio 3": null,
+            "Notas": null
+          },
+          {
+            "Sigla": "RTP",
+            "Descripción": "Retinopatia.",
+            "Servicio 1": null,
+            "Servicio 2": null,
+            "Servicio 3": null,
+            "Notas": null
+          },
+          {
+            "Sigla": "Pa",
+            "Descripción": "En el Sistema Internacional de Unidades, símbolo del pascal (unidad de presión).",
+            "Servicio 1": null,
+            "Servicio 2": null,
+            "Servicio 3": null,
+            "Notas": null
+          },
+          {
+            "Sigla": "Pa",
+            "Descripción": "Presión parcial en sangre arterial.",
+            "Servicio 1": null,
+            "Servicio 2": null,
+            "Servicio 3": null,
+            "Notas": null
+          },
+          {
+            "Sigla": "TPA",
+            "Descripción": "Tissue  plasminogen activator(Activador del plasminógeno tisular).",
+            "Servicio 1": null,
+            "Servicio 2": null,
+            "Servicio 3": null,
+            "Notas": null
+          },
+          {
+            "Sigla": "tPA",
+            "Descripción": "Tissue  plasminogen activator(Activador del plasminógeno tisular).",
+            "Servicio 1": null,
+            "Servicio 2": null,
+            "Servicio 3": null,
+            "Notas": null
+          }
+        ]
+      }
+    ],
+    "morph": []
+  },
+  "textBackground": {
+    "diag": [
+      {
+        "entity": "HTA",
+        "start": 43,
+        "end": 46,
+        "otros": "",
+        "caused_by": null,
+        "metadata": {
+          "site": "corazón",
+          "etiology": "desconocido",
+          "certainty": "confirmado",
+          "temporal_state": "antecedente",
+          "course": "desconocido",
+          "laterality": "ninguno",
+          "external_cause": "no",
+          "pregnancy": "no_aplica",
+          "neonatal": "no",
+          "severity_complications": "no_especificado",
+          "complication_present": "no",
+          "initials": "si",
+          "post_surgical": null
+        },
+        "posible_matches": [
+          {
+            "Sigla": "HTA",
+            "Descripción": "Hipertensión arterial diastólica.",
+            "Servicio 1": "Cardiología y Cirugía vascular",
+            "Servicio 2": "Cuidados intensivos",
+            "Servicio 3": "Medicina interna",
+            "Notas": null
+          },
+          {
+            "Sigla": "HTA",
+            "Descripción": "Hipertensión arterial.",
+            "Servicio 1": "Cardiología y Cirugía vascular",
+            "Servicio 2": "Cuidados intensivos",
+            "Servicio 3": "Medicina interna",
+            "Notas": null
+          },
+          {
+            "Sigla": "HTA",
+            "Descripción": "Histerectomía total abdominal.",
+            "Servicio 1": "Ginecología y patología mamaria",
+            "Servicio 2": "Cirugía general y digestiva",
+            "Servicio 3": null,
+            "Notas": null
+          }
+        ]
+      },
+      {
+        "entity": "DM2",
+        "start": 95,
+        "end": 98,
+        "otros": "",
+        "caused_by": null,
+        "metadata": {
+          "site": "pancreas",
+          "etiology": "desconocido",
+          "certainty": "confirmado",
+          "temporal_state": "antecedente",
+          "course": "desconocido",
+          "laterality": "ninguno",
+          "external_cause": "no",
+          "pregnancy": "no_aplica",
+          "neonatal": "no",
+          "severity_complications": "no_especificado",
+          "complication_present": "no",
+          "initials": "si",
+          "post_surgical": null
+        },
+        "posible_matches": [
+          {
+            "Sigla": "DM2",
+            "Descripción": "Diabetes mellitus tipo 2.",
+            "Servicio 1": "Endocrinología y nutrición",
+            "Servicio 2": null,
+            "Servicio 3": null,
+            "Notas": null
+          }
+        ]
+      },
+      {
+        "entity": "DLP mixta",
+        "start": 129,
+        "end": 138,
+        "otros": "",
+        "caused_by": null,
+        "metadata": {
+          "site": "corazón",
+          "etiology": "desconocido",
+          "certainty": "confirmado",
+          "temporal_state": "antecedente",
+          "course": "desconocido",
+          "laterality": "ninguno",
+          "external_cause": "no",
+          "pregnancy": "no_aplica",
+          "neonatal": "no",
+          "severity_complications": "no_especificado",
+          "complication_present": "no",
+          "initials": "si",
+          "post_surgical": null
+        },
+        "posible_matches": [
+          {
+            "Sigla": "DLP",
+            "Descripción": "Dislipemia.",
+            "Servicio 1": "Endocrinología y nutrición",
+            "Servicio 2": "Medicina interna",
+            "Servicio 3": null,
+            "Notas": null
+          }
+        ]
+      },
+      {
+        "entity": "Fumadora activa",
+        "start": 173,
+        "end": 188,
+        "otros": "",
+        "caused_by": null,
+        "metadata": {
+          "site": null,
+          "etiology": "toxico",
+          "certainty": "confirmado",
+          "temporal_state": "antecedente",
+          "course": "desconocido",
+          "laterality": "ninguno",
+          "external_cause": "no",
+          "pregnancy": "no_aplica",
+          "neonatal": "no",
+          "severity_complications": "no_especificado",
+          "complication_present": "no",
+          "initials": "no",
+          "post_surgical": null
+        }
+      }
+    ],
+    "proc": [],
+    "morph": []
+  },
+  "textEvolution": {
+    "diag": [],
+    "proc": [],
+    "morph": []
+  },
+  "textAnamnesis": {
+    "diag": [],
+    "proc": [],
+    "morph": []
+  },
+  "textProcedures": {
+    "diag": [],
+    "proc": [],
+    "morph": []
+  },
+  "textOthers": {
+    "diag": [],
+    "proc": [],
+    "morph": []
+  },
+  "idCoder": 612,
+  "age": 54,
+  "biologicalSex": false,
+  "service": 108,
+  "modelVersion": "v1.0",
+  "_raw_texts": {
+    "textClinicalJudgement": "Paciente mujer de 54 años que acude al servicio de Urgencias por presentar cuadro compatible con ACV isquémico agudo de 3 horas de evolución, manifestado por disartria y hemiparesia derecha brusca mientras caminaba. \n\nA la exploración física inicial se calcula una escala NIHSS de 14 puntos. Se solicita TC craneal urgente que descarta sangrado agudo, confirmándose el diagnóstico de ICTUS isquémico en el territorio de la ACM izquierda. Tras verificar la ausencia de contraindicaciones, se inicia tratamiento de reperfusión mediante rTPA intravenoso dentro de la ventana terapéutica.",
+    "textBackground": "Entre sus antecedentes personales destacan HTA de 10 años de evolución en tratamiento con AGL, DM2 mal controlada (HbA1c 8.2%) y DLP mixta. Niega antecedente de AIT previo. Fumadora activa de 10 cigarrillos/día.",
+    "textEvolution": "",
+    "textAnamnesis": "",
+    "textProcedures": "",
+    "textOthers": ""
+  }
+}
